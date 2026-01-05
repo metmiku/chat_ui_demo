@@ -11,7 +11,6 @@ import {
   SheetTitle,
 } from "@/components/ui/sheet"
 import image1 from "@/assets/images/image-one.png"
-import image2 from "@/assets/images/image-2.png"
 import image3 from "@/assets/images/image-3.png"
 import image4 from "@/assets/images/image-4.jpg"
 import image5 from "@/assets/images/image-5.jpg"
